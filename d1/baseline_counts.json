@@ -1,0 +1,12 @@
+{
+  "clients": 1253,
+  "demand_files": 2298,
+  "demand_trades": 2412,
+  "candidates": 2705,
+  "trade_assignments": 2579,
+  "cities": 38,
+  "visa_categories": 199,
+  "embassies": 4,
+  "medical_centers": 39,
+  "auth_users": 4
+}

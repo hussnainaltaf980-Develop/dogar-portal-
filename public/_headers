@@ -1,0 +1,12 @@
+# Cloudflare Pages static-asset security headers.
+# The Hono worker applies these headers to every dynamic (worker-handled)
+# response; static assets excluded from the worker via _routes.json
+# (/assets/*, /forms/*, /favicon.ico, images) are covered here so the whole
+# site ships the same baseline security headers in production.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-XSS-Protection: 0

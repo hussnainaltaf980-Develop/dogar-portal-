@@ -1,0 +1,36 @@
+# Project TODO
+
+- [x] Re-run the existing Dogar OEP portal from its original project directory and confirm the authenticated preview loads with the preserved data set.
+- [x] Audit every existing desktop route for complete data fields, navigation, visual polish, pagination, role-aware controls, and workflow continuity. Dashboard, Clients, Demand Files, Candidates, Documents, Users, Visa Categories, Embassies, Cities, Medical Centers, Contacts, and Settings reviewed.
+- [x] Audit the login page, clients, demand files, candidates, documents, profile, notifications, and all drawer/dialog interactions at mobile viewport sizes.
+- [x] Verify touch-friendly controls, responsive tables/cards, mobile navigation, drawer forms, assignment wizard steps, and direct-print actions.
+- [x] Correct any remaining implementation defects found during the desktop or mobile audit without replacing the existing project or changing its established visual design.
+- [x] Replace the mobile Clients table with a touch-friendly card presentation that exposes name, city, country, phone, status, and Open navigation without horizontal clipping.
+- [x] Re-run TypeScript, lint, API regression tests, production build, and browser verification after corrections.
+- [x] Save final evidence and provide the existing project preview and completion status.
+- [x] Restore the archived existing source, bundle, dependencies, local D1 schema, baseline accounts, and 31-test workflow verification after the sandbox reset.
+- [x] Confirm the continued restored portal preview and audit baseline remain available after the accidental stop action.
+- [x] Resolve only any newly observed issue in the existing portal, then revalidate its preserved workflows. No newly observed issue required a code or data change during the continued live check.
+- [x] Reverify the restored demand-capacity and contextual candidate-drawer workflow after the accidental stop action.
+- [x] Reverify both exhausted and available trade states without creating or modifying any candidate records.
+- [x] Reverify the five-step demand-scoped assignment wizard opens and closes cleanly without creating test data.
+- [x] Re-run the existing portal’s type check, lint, API regression suite, and production build; restart its local preview; then provide a freshly verified preview link and login credentials.
+- [x] Inspect the existing Cloudflare/D1 schema, request boundaries, branding configuration, and deployment handoff for safe multi-tenant extension points.
+- [x] Design a migration-safe tenant model that keeps all current Dogar records, workflow, branding, and permissions exclusively in the Dogar tenant.
+- [x] Add tenant resolution and server-enforced tenant scoping to the existing portal without enabling cross-tenant data access.
+- [x] Add per-tenant branding and controlled feature configuration while preserving the current Dogar visual identity and feature set.
+- [x] Validate tenant isolation, regression behavior, build output, and preview; document production blockers including managed PostgreSQL, secret operations, backups/restores, and production-scale performance testing.
+- [x] Analyze every uploaded reference screenshot and scanned document at readable detail, preserving a traceable mapping from each image to the relevant portal surface or document template.
+- [x] Refine the existing Demand Detail and Client Detail information architecture with professional tabbed sections, expanded spacing, and non-collapsing access to key operational information.
+- [x] Add a demand-file creation flow with required-field validation and a server-generated next file number that cannot collide under concurrent creation.
+- [x] Implement embassy-driven document availability, including Karachi/Islamabad visa form choices, without changing the current demand-only candidate assignment workflow.
+- [x] Add the reference-led candidate barcode document with a human-readable barcode value and preserve the existing scanned-template coordinate engine.
+- [x] Extend the candidate list with Embassy, Visa Form, and Bataq No. fields while retaining server-side pagination and responsive layouts.
+- [x] Verify direct browser printing from demand and candidate document controls without redirecting away from the active detail context.
+- [x] Re-run visual, API, TypeScript, lint, build, and browser validation; provide an updated preview of the existing portal only.
+- [x] Restore a fresh temporary preview after the sandbox link expired and verify it loads before sharing the replacement URL.
+- [ ] Complete permanent Cloudflare publication from a trusted user-authenticated machine using the existing deployment handoff; do not publish from the sandbox while Cloudflare SSO verification is blocked.
+- [ ] Confirm the intended Cloudflare account and production Pages/D1 resources before any permanent publication.
+- [ ] Prepare a repeatable approved-change release procedure: build, type-check, lint, regression test, review, and deploy the existing Dogar portal to the same permanent Cloudflare site.
+- [ ] Inspect and safely synchronize only the existing Dogar OEP portal source with `hussnainaltaf980-Develop/Dogar-Trading-Corporation` after confirming the remote’s current branch and contents.
+- [ ] Add a repository release workflow that runs the existing portal’s quality gate before Cloudflare deployment, with deployment credentials supplied later as encrypted repository secrets.
