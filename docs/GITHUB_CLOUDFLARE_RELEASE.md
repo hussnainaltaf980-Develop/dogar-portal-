@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This repository release configuration keeps the **existing Dogar OEP Portal** on one permanent Cloudflare Pages project. It validates each pull request and every push to `main`, then deploys only when the protected production configuration has been completed. It does not change Dogar branding, workflows, or tenant-owned records.
+This repository release configuration keeps the **existing React/Cloudflare Dogar OEP Portal** on one permanent Cloudflare Pages project. The separate `react-cloudflare-release` branch is used because the repository's `main` branch already hosts a different FastAPI portal. It validates pull requests and every push to `react-cloudflare-release`, then deploys only when the protected production configuration has been completed. It does not change Dogar branding, workflows, or tenant-owned records.
 
 > **Current safety state:** Validation runs after the workflow is committed. Publication remains deliberately disabled until the one-time Cloudflare bootstrap succeeds and `CLOUDFLARE_PRODUCTION_READY` is set to `true`.
 
@@ -33,7 +33,7 @@ Never commit tokens, production database identifiers, customer/candidate exports
 
 ## Every approved change
 
-For each future portal change, use a pull request and merge only after the **Validate existing portal source** job succeeds. That job runs the locked dependency install, TypeScript check, lint, and production build. Once `CLOUDFLARE_PRODUCTION_READY=true` is set, a merge to `main` applies additive D1 migrations and publishes the validated bundle to the same Pages project.
+For each future portal change, use a pull request and merge only after the **Validate existing portal source** job succeeds. That job runs the locked dependency install, TypeScript check, lint, and production build. Once `CLOUDFLARE_PRODUCTION_READY=true` is set, a merge to `react-cloudflare-release` applies additive D1 migrations and publishes the validated bundle to the same Pages project.
 
 The full API regression suite deliberately remains in the controlled local/trusted environment until a separate redacted CI fixture is designed. The real Dogar seed data is not copied into the public repository.
 

@@ -33,4 +33,8 @@
 - [ ] Confirm the intended Cloudflare account and production Pages/D1 resources before any permanent publication.
 - [ ] Prepare a repeatable approved-change release procedure: build, type-check, lint, regression test, review, and deploy the existing Dogar portal to the same permanent Cloudflare site.
 - [ ] Inspect and safely synchronize only the existing Dogar OEP portal source with `hussnainaltaf980-Develop/Dogar-Trading-Corporation` after confirming the remote’s current branch and contents.
-- [ ] Add a repository release workflow that runs the existing portal’s quality gate before Cloudflare deployment, with deployment credentials supplied later as encrypted repository secrets.
+- [x] Add a repository release workflow that runs the existing portal’s quality gate before Cloudflare deployment, with deployment credentials supplied later as encrypted repository secrets.
+- [ ] Create a new private repository under the authorized `Hussnainaltaf` account and publish only the reviewed existing Dogar portal source with sensitive operational data excluded.
+- [x] Inspect and safely synchronize the existing Dogar portal source with the already authorized `hussnainaltaf980-Develop/dogar-portal-` repository instead of creating a replacement repository.
+- [x] Publish the existing React/Cloudflare Dogar portal only to a dedicated release branch in `hussnainaltaf980-Develop/dogar-portal-`, preserving its existing FastAPI main branch unchanged.
+- [ ] Align the guarded GitHub workflow trigger with the dedicated `react-cloudflare-release` branch before enabling permanent Cloudflare publication.

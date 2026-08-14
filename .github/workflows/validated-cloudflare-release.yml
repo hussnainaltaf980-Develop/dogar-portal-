@@ -2,9 +2,9 @@ name: Validate and release Dogar OEP Portal
 
 on:
   pull_request:
-    branches: [main]
+    branches: [react-cloudflare-release]
   push:
-    branches: [main]
+    branches: [react-cloudflare-release]
   workflow_dispatch:
 
 permissions:
@@ -41,9 +41,9 @@ jobs:
         run: npm run build
 
   deploy:
-    name: Deploy validated main branch to Cloudflare
+    name: Deploy validated React release branch to Cloudflare
     needs: validate
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.CLOUDFLARE_PRODUCTION_READY == 'true'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/react-cloudflare-release' && vars.CLOUDFLARE_PRODUCTION_READY == 'true'
     runs-on: ubuntu-latest
     environment:
       name: production
@@ -84,4 +84,4 @@ jobs:
         run: npx wrangler d1 migrations apply dogar-oep-production --remote --config wrangler.jsonc
 
       - name: Publish validated Pages bundle
-        run: npx wrangler pages deploy dist --project-name "$CLOUDFLARE_PAGES_PROJECT" --branch main --config wrangler.jsonc
+        run: npx wrangler pages deploy dist --project-name "$CLOUDFLARE_PAGES_PROJECT" --branch react-cloudflare-release --config wrangler.jsonc
